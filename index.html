@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chatt Brothers Lawn Care</title>
+<style>
+:root{
+--blue:#123B6A;
+--green:#4CAF50;
+--light:#f7f9fb;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,Arial,sans-serif;color:#222;line-height:1.6}
+header{position:fixed;top:0;width:100%;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);z-index:1000;padding:15px 8%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.logo{font-size:1.3rem;font-weight:800;color:var(--blue)}
+nav a{text-decoration:none;color:#333;margin-left:24px;font-weight:600}
+.hero{
+min-height:100vh;
+background:linear-gradient(rgba(18,59,106,.65),rgba(18,59,106,.55)),
+url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=2000&auto=format&fit=crop') center/cover;
+display:flex;align-items:center;color:#fff;padding:120px 8% 80px;
+}
+.hero-content{max-width:700px}
+.badge{display:inline-block;background:rgba(255,255,255,.15);padding:8px 14px;border-radius:50px;margin-bottom:20px}
+h1{font-size:4rem;line-height:1.05;margin-bottom:20px}
+.hero p{font-size:1.2rem;margin-bottom:30px}
+.btn{padding:16px 28px;border-radius:10px;text-decoration:none;font-weight:700;display:inline-block;margin-right:10px}
+.btn-green{background:var(--green);color:#fff}
+.btn-white{background:#fff;color:var(--blue)}
+section{padding:90px 8%}
+.section-title{text-align:center;font-size:2.5rem;color:var(--blue);margin-bottom:15px}
+.section-sub{text-align:center;color:#666;max-width:700px;margin:0 auto 50px}
+.grid{display:grid;gap:25px}
+.services{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:#fff;padding:30px;border-radius:16px;box-shadow:0 8px 25px rgba(0,0,0,.07)}
+.card h3{margin-bottom:10px;color:var(--blue)}
+.stats{background:var(--blue);color:#fff}
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;text-align:center}
+.stat{padding:20px}
+.stat h3{font-size:2rem}
+.about{display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:center}
+.about img{width:100%;border-radius:20px}
+.service-areas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.area{background:#eaf6eb;color:#246a28;padding:12px 18px;border-radius:50px;font-weight:600}
+.cta{background:linear-gradient(135deg,var(--blue),#1e4f87);color:#fff;text-align:center}
+.form{max-width:800px;margin:auto;background:#fff;padding:35px;border-radius:20px}
+.form input,.form textarea,.form select{width:100%;padding:14px;margin:10px 0;border:1px solid #ddd;border-radius:10px;font-family:inherit;font-size:1rem}
+.form button{background:var(--green);color:#fff;border:none;width:100%;padding:16px;border-radius:10px;font-weight:700;font-size:1rem;cursor:pointer}
+.form button:hover{background:#3d9140}
+footer{background:#0b2340;color:#fff;padding:50px 8%;text-align:center}
+footer p{margin:6px 0}
+footer a{color:#a8c8f0;text-decoration:none}
+@media(max-width:900px){
+h1{font-size:2.8rem}
+.about{grid-template-columns:1fr}
+nav{display:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">CHATT BROTHERS LAWN CARE</div>
+<nav>
+<a href="#services">Services</a>
+<a href="#about">About</a>
+<a href="#estimate">Estimate</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<div class="badge">Serving Chattanooga &amp; Surrounding Areas</div>
+<h1>Local. Dependable. Affordable.</h1>
+<p>Professional lawn mowing, maintenance, cleanup, and property care designed for homeowners who want reliable service and a great-looking yard.</p>
+<a class="btn btn-green" href="#estimate">Get Free Estimate</a>
+<a class="btn btn-white" href="tel:0000000000">Call Now</a>
+</div>
+</section>
+
+<section class="stats">
+<div class="stats-grid">
+<div class="stat"><h3>Free</h3><p>Estimates</p></div>
+<div class="stat"><h3>Recurring</h3><p>Lawn Service Available</p></div>
+<div class="stat"><h3>Local</h3><p>Chattanooga Company</p></div>
+</div>
+</section>
+
+<section id="services">
+<h2 class="section-title">Our Services</h2>
+<p class="section-sub">Simple lawn care solutions that keep your property looking clean, healthy, and maintained.</p>
+
+<div class="grid services">
+<div class="card"><h3>Lawn Mowing</h3><p>Professional mowing for residential properties.</p></div>
+<div class="card"><h3>Weedeating &amp; Edging</h3><p>Crisp lines and clean finishing touches.</p></div>
+<div class="card"><h3>Bush Trimming</h3><p>Keep shrubs neat and under control.</p></div>
+<div class="card"><h3>Leaf Cleanup</h3><p>Seasonal cleanup for a cleaner property.</p></div>
+<div class="card"><h3>Gutter Cleaning</h3><p>Remove debris and improve water flow.</p></div>
+<div class="card"><h3>Mulch Installation</h3><p>Fresh mulch that improves curb appeal.</p></div>
+</div>
+</section>
+
+<section id="about" style="background:#f7f9fb">
+<div class="about">
+<img src="https://images.unsplash.com/photo-1598902108854-10e335adac99?q=80&w=1200&auto=format&fit=crop" alt="Lawn care professional at work">
+<div>
+<h2 style="color:#123B6A;font-size:2.3rem">A Local Chattanooga Lawn Care Company</h2>
+<p>Chatt Brothers Lawn Care was built around one goal: providing dependable lawn service homeowners can trust. We focus on consistent scheduling, strong communication, and quality work.</p>
+<br>
+<p>Whether you need weekly mowing, seasonal cleanup, mulch installation, or general property maintenance, we're committed to helping your home look its best.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Service Areas</h2>
+<div class="service-areas">
+<span class="area">Chattanooga</span>
+<span class="area">East Brainerd</span>
+<span class="area">East Ridge</span>
+<span class="area">Brainerd</span>
+<span class="area">Ooltewah</span>
+<span class="area">Harrison</span>
+<span class="area">North Georgia</span>
+</div>
+</section>
+
+<section class="cta" id="estimate">
+<h2 class="section-title" style="color:white">Request Your Free Estimate</h2>
+<p class="section-sub" style="color:#d9e5f5">Tell us about your property and we'll get back with you as soon as possible.</p>
+
+<form class="form" name="estimate" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you">
+  <input type="hidden" name="form-name" value="estimate">
+  <p style="display:none"><label>Don't fill this out: <input name="bot-field"></label></p>
+  <input type="text" name="name" placeholder="Full Name" required>
+  <input type="tel" name="phone" placeholder="Phone Number" required>
+  <input type="email" name="email" placeholder="Email Address" required>
+  <input type="text" name="address" placeholder="Property Address" required>
+  <input type="text" name="service" placeholder="Service Needed">
+  <textarea name="message" rows="5" placeholder="Additional Information"></textarea>
+  <button type="submit">REQUEST MY FREE ESTIMATE</button>
+</form>
+</section>
+
+<footer>
+<h3>Chatt Brothers Lawn Care</h3>
+<p>Local. Dependable. Affordable.</p>
+<p><a href="mailto:chattbrotherslawncare@gmail.com">chattbrotherslawncare@gmail.com</a></p>
+</footer>
+
+</body>
+</html>
